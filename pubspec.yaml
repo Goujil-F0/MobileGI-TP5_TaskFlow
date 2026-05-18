@@ -9,6 +9,8 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  flutter_riverpod: ^2.5.1
+  uuid: ^4.4.0 # For unique task IDs
 
 dev_dependencies:
   flutter_test:
